@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SecureSpace | Login System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app-wrapper">
+
+        <!-- Authentication Screen -->
+        <section class="auth-screen" id="auth-screen">
+
+            <div class="auth-brand">
+                <span class="brand-icon">S</span>
+                <span>SecureSpace</span>
+            </div>
+
+            <div class="auth-layout">
+
+                <!-- Left Information Panel -->
+                <div class="auth-intro">
+
+                    <p class="intro-label">YOUR DIGITAL SPACE</p>
+
+                    <h1>Welcome to a more <span>secure</span> experience.</h1>
+
+                    <p class="intro-description">
+                        Manage your personal space with a simple,
+                        intuitive and user-friendly experience.
+                    </p>
+
+                    <div class="intro-feature">
+                        <span>✓</span>
+                        <p>Simple account management</p>
+                    </div>
+
+                    <div class="intro-feature">
+                        <span>✓</span>
+                        <p>Personalised user dashboard</p>
+                    </div>
+
+                    <div class="intro-feature">
+                        <span>✓</span>
+                        <p>Easy access to your account</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Right Form Panel -->
+                <div class="auth-panel">
+
+                    <!-- Login Form -->
+                    <div class="auth-form-container" id="login-container">
+
+                        <div class="form-heading">
+                            <p class="form-eyebrow">WELCOME BACK</p>
+                            <h2>Sign In</h2>
+                            <p>Enter your details to access your account.</p>
+                        </div>
+
+                        <form id="login-form">
+
+                            <div class="input-group">
+                                <label for="login-email">Email Address</label>
+
+                                <input
+                                    type="email"
+                                    id="login-email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                            <div class="input-group">
+                                <label for="login-password">Password</label>
+
+                                <div class="password-field">
+                                    <input
+                                        type="password"
+                                        id="login-password"
+                                        placeholder="Enter your password"
+                                        autocomplete="current-password"
+                                        required
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="toggle-password"
+                                        data-target="login-password"
+                                    >
+                                        Show
+                                    </button>
+                                </div>
+                            </div>
+
+                            <p class="form-message" id="login-message" aria-live="polite"></p>
+
+                            <button type="submit" class="submit-btn">
+                                Sign In <span>→</span>
+                            </button>
+
+                        </form>
+
+                        <p class="switch-text">
+                            Don't have an account?
+                            <button type="button" id="show-signup">Create Account</button>
+                        </p>
+
+                    </div>
+
+
+                    <!-- Registration Form -->
+                    <div class="auth-form-container hidden" id="signup-container">
+
+                        <div class="form-heading">
+                            <p class="form-eyebrow">GET STARTED</p>
+                            <h2>Create Account</h2>
+                            <p>Fill in your details to get started.</p>
+                        </div>
+
+                        <form id="signup-form">
+
+                            <div class="input-group">
+                                <label for="signup-name">Full Name</label>
+
+                                <input
+                                    type="text"
+                                    id="signup-name"
+                                    placeholder="Enter your full name"
+                                    minlength="2"
+                                    maxlength="60"
+                                    autocomplete="name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="input-group">
+                                <label for="signup-email">Email Address</label>
+
+                                <input
+                                    type="email"
+                                    id="signup-email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                            <div class="input-group">
+                                <label for="signup-password">Password</label>
+
+                                <div class="password-field">
+                                    <input
+                                        type="password"
+                                        id="signup-password"
+                                        placeholder="Create a password"
+                                        minlength="8"
+                                        autocomplete="new-password"
+                                        required
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="toggle-password"
+                                        data-target="signup-password"
+                                    >
+                                        Show
+                                    </button>
+                                </div>
+
+                                <small class="input-hint">
+                                    At least 8 characters with a letter and a number.
+                                </small>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="confirm-password">Confirm Password</label>
+
+                                <div class="password-field">
+                                    <input
+                                        type="password"
+                                        id="confirm-password"
+                                        placeholder="Re-enter your password"
+                                        autocomplete="new-password"
+                                        required
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="toggle-password"
+                                        data-target="confirm-password"
+                                    >
+                                        Show
+                                    </button>
+                                </div>
+                            </div>
+
+                            <p class="form-message" id="signup-message" aria-live="polite"></p>
+
+                            <button type="submit" class="submit-btn">
+                                Create Account <span>→</span>
+                            </button>
+
+                        </form>
+
+                        <p class="switch-text">
+                            Already have an account?
+                            <button type="button" id="show-login">Sign In</button>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <footer class="auth-footer">
+                <span>SecureSpace | Oasis Infobyte Internship</span>
+                <a href="../index.html">← Back to Portfolio</a>
+            </footer>
+
+        </section>
+
+
+        <!-- User Dashboard -->
+        <section class="dashboard hidden" id="dashboard">
+
+            <header class="dashboard-header">
+
+                <a href="#" class="dashboard-brand">
+                    <span class="brand-icon">S</span>
+                    SecureSpace
+                </a>
+
+                <button type="button" id="logout-btn" class="logout-btn">
+                    Log Out ↗
+                </button>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <div class="dashboard-welcome">
+                    <p class="form-eyebrow">YOUR PERSONAL SPACE</p>
+
+                    <h1>Welcome, <span id="user-name">User</span>!</h1>
+
+                    <p>
+                        You have successfully logged in.
+                        Your personal dashboard is ready.
+                    </p>
+                </div>
+
+                <div class="dashboard-grid">
+
+                    <div class="dashboard-card">
+                        <div class="dashboard-card-icon">✓</div>
+                        <p>Account Status</p>
+                        <h3>Active</h3>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="dashboard-card-icon">@</div>
+                        <p>Registered Email</p>
+                        <h3 id="user-email">user@example.com</h3>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="dashboard-card-icon">◷</div>
+                        <p>Account Access</p>
+                        <h3>Successful</h3>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-info">
+                    <h2>Account Overview</h2>
+                    <p>
+                        Your account session is currently active.
+                        You can log out whenever you finish using this demo.
+                    </p>
+                </div>
+
+                <a href="../index.html" class="portfolio-btn">
+                    ← Return to Portfolio
+                </a>
+
+            </div>
+
+            <footer class="dashboard-footer">
+                Login Authentication System | Oasis Infobyte Internship 2026–27
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
