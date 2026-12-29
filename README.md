@@ -135,7 +135,7 @@ During this internship, I gained practical experience in:
 
 ## Live Portfolio
 
-**Portfolio Website:** [\[Add your GitHub Pages URL here\]](https://adarshjha-01.github.io/OIBSIP/)
+**Portfolio Website:** [\[View Live Website\]](https://adarshjha-01.github.io/OIBSIP/)
 
 ---
 
